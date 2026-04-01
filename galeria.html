@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria - Tokio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Strona Główna</a>
+        <a href="informacje.html">Więcej informacji</a>
+        <a href="galeria.html">Galeria</a>
+        <a href="quiz.html">Quiz</a>
+    </nav>
+
+    <div class="container">
+        <h1>Galeria Zdjęć z Tokio</h1>
+        <p>Przejrzyj 10 zdjęć z mojego wymarzonego miasta (możesz klikać strzałkami po bokach).</p>
+
+        <div class="slider-container">
+            <div class="slide"><img src="https://images.pexels.com/photos/4981719/pexels-photo-4981719.jpeg" alt="Tokio 1"></div>
+            <div class="slide"><img src="https://images.pexels.com/photos/7580496/pexels-photo-7580496.jpeg" alt="Tokio 2"></div>
+            <div class="slide"><img src="https://images.pexels.com/photos/2067048/pexels-photo-2067048.jpeg" alt="Tokio 3"></div>
+            <div class="slide"><img src="https://images.pexels.com/photos/5905666/pexels-photo-5905666.jpeg"alt="Tokio 4"></div>
+            <div class="slide"><img src="https://images.pexels.com/photos/5769475/pexels-photo-5769475.jpeg" alt="Tokio 5"></div>
+            <div class="slide"><img src="https://images.pexels.com/photos/35917683/pexels-photo-35917683.jpeg" alt="Tokio 6"></div>
+            <div class="slide"><img src="https://images.pexels.com/photos/5292463/pexels-photo-5292463.jpeg" alt="Tokio 7"></div>
+            <div class="slide"><img src="https://images.pexels.com/photos/5393178/pexels-photo-5393178.jpeg" alt="Tokio 8"></div>
+            <div class="slide"><img src="https://images.pexels.com/photos/3014737/pexels-photo-3014737.jpeg" alt="Tokio 9"></div>
+            <div class="slide"><img src="https://images.pexels.com/photos/2451043/pexels-photo-2451043.jpeg" alt="Tokio 10"></div>
+
+            <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+            <a class="next" onclick="changeSlide(1)">&#10095;</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

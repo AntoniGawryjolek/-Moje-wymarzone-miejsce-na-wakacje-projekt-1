@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - Tokio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Strona Główna</a>
+        <a href="informacje.html">Więcej informacji</a>
+        <a href="galeria.html">Galeria</a>
+        <a href="quiz.html">Quiz</a>
+    </nav>
+
+    <div class="container">
+        <h1>Szybki Quiz o Tokio!</h1>
+        <p>Sprawdź, co zapamiętałeś z mojej strony. Po kliknięciu "Sprawdź wynik", poprawne odpowiedzi zaświecą się na zielono, a złe na czerwono.</p>
+
+        <div class="quiz-container">
+            <div class="question" id="question1">
+                <h3>1. Na jakiej wyspie leży Tokio?</h3>
+                <label><input type="radio" name="q1" value="a"> Honsiu</label>
+                <label><input type="radio" name="q1" value="b"> Hokkaido</label>
+                <label><input type="radio" name="q1" value="c"> Kiusiu</label>
+            </div>
+
+            <div class="question" id="question2">
+                <h3>2. Która dzielnica jest uznawana za raj dla graczy i fanów anime?</h3>
+                <label><input type="radio" name="q2" value="a"> Asakusa</label>
+                <label><input type="radio" name="q2" value="b"> Shinjuku</label>
+                <label><input type="radio" name="q2" value="c"> Akihabara</label>
+            </div>
+
+            <div class="question" id="question3">
+                <h3>3. Jak nazywa się najsłynniejsze i najbardziej ruchliwe skrzyżowanie w Tokio?</h3>
+                <label><input type="radio" name="q3" value="a"> Skrzyżowanie Ueno</label>
+                <label><input type="radio" name="q3" value="b"> Skrzyżowanie Shibuya</label>
+                <label><input type="radio" name="q3" value="c"> Skrzyżowanie Ginza</label>
+            </div>
+
+            <div class="question" id="question4">
+                <h3>4. Jak nazywa się najwyższa wieża telewizyjna w Japonii?</h3>
+                <label><input type="radio" name="q4" value="a"> Tokyo Skytree</label>
+                <label><input type="radio" name="q4" value="b"> Tokyo Tower</label>
+                <label><input type="radio" name="q4" value="c"> Fuji Tower</label>
+            </div>
+
+            <div class="question" id="question5">
+                <h3>5. Jaki napój (rodzaj sproszkowanej zielonej herbaty) jest bardzo popularny w Japonii?</h3>
+                <label><input type="radio" name="q5" value="a"> Yerba Mate</label>
+                <label><input type="radio" name="q5" value="b"> Matcha</label>
+                <label><input type="radio" name="q5" value="c"> Rooibos</label>
+            </div>
+
+            <button id="submit-quiz">Sprawdź wynik</button>
+            <div id="quiz-result"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

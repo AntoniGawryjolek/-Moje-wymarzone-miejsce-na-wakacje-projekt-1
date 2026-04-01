@@ -1,0 +1,153 @@
+/* style.css */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    /* Jasnoszary background, żeby fiolet dobrze wyglądał */
+    background-color: #f3f0f5; 
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Fioletowe menu nawigacyjne */
+nav {
+    background-color: #4a235a;
+    padding: 15px 0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+nav a {
+    color: #e8daef;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #d2b4de; /* Jaśniejszy fiolet po najechaniu */
+}
+
+/* Główny kontener na środek strony */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+h1, h2, h3 {
+    color: #5b2c6f; /* Ciemny fiolet na nagłówki */
+    margin-bottom: 20px;
+}
+
+p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* Wygląd przycisków */
+button {
+    background-color: #8e44ad;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #732d91;
+}
+
+/* Sekcja z ciekawostkami - domyślnie schowana */
+#trivia-content {
+    display: none;
+    background-color: #f5eef8;
+    padding: 15px;
+    border-left: 5px solid #8e44ad;
+    margin-top: 15px;
+    border-radius: 0 5px 5px 0;
+}
+
+/* --- SLIDER ZDJĘĆ --- */
+.slider-container {
+    position: relative;
+    max-width: 100%;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.slide {
+    display: none;
+    width: 100%;
+}
+
+.slide img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover; /* zeby ucinało a nie spłaszczało zdjęcia */
+}
+
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    padding: 16px;
+    margin-top: -22px;
+    color: white;
+    font-weight: bold;
+    font-size: 24px;
+    transition: 0.3s;
+    border-radius: 0 5px 5px 0;
+    user-select: none;
+    background-color: rgba(74, 35, 90, 0.6);
+}
+
+.next {
+    right: 0;
+    border-radius: 5px 0 0 5px;
+}
+
+.prev:hover, .next:hover {
+    background-color: rgba(74, 35, 90, 0.9);
+}
+
+/* --- QUIZ --- */
+.question {
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    transition: background-color 0.3s; /* Płynne wejście kolorów błędu/sukcesu */
+}
+
+.question label {
+    display: block;
+    margin-bottom: 5px;
+    cursor: pointer;
+}
+
+#quiz-result {
+    margin-top: 20px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #5b2c6f;
+}
